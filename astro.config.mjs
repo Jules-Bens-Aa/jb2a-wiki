@@ -103,13 +103,17 @@ export default defineConfig({
                     'getting-started/understanding-automation',
                     'getting-started/our-patreon',
                     'getting-started/discord',
+                    'getting-started/glossary',
                 ]
             },
             {
                 label: 'Install & Use',
                 collapsed: true,
                 items: [
-                    'getting-started/guides',
+                    'getting-started/install',
+                    'getting-started/update',
+                    'getting-started/use-assets',
+                    'getting-started/automated-animations',
                     'getting-started/jb2a-fvtt',
                     'getting-started/jb2a-other-vtts',
                 ]
