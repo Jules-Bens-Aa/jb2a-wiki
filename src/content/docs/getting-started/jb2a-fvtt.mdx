@@ -1,5 +1,5 @@
 ---
-title: FoundryVTT
+title: Advanced FoundryVTT
 ---
 
 import { Image } from 'astro:assets';
@@ -31,7 +31,7 @@ The red error messages are what we're looking for. Most of the time, they'll giv
 
 <Aside>
 Take a screenshot of it if you're reporting the error, it could be really useful!
-    - Windows: `ALT + SHIFT + S` to open the Snipping tool.
+    - Windows: `WINDOWS + SHIFT + S` to open the Snipping tool.
 </Aside>
 
 If you're overwhelmed with the huge amount of logs, you can clear the console by pressing a button like this one. Here it's on Chrome but there will be a similar one on other browsers:
@@ -56,7 +56,7 @@ Now that you know a bit more about Javascript, macros and FoundryVTT's API, you 
 In simple words, everytime something happens in your game, a hook is triggered. It can be from you hovering your mouse on a Token, using a skill, opening a character sheet, the list goes on and on. FoundryVTT provides hooks by default and every system and module can implement its own hooks.
 To interact with these hooks, retrieving the data and doing something with it, it's usually better to use a world script. If you use a macro, you'd have to execute it every time you load or refresh your game.  
 
-It's a vast subject and behond the scope of this website. However, here is some <a href="https://foundryvtt.wiki/en/basics/world-scripts">documentation on World scripts</a>
+It's a vast subject and beyond the scope of this website. However, here is some <a href="https://foundryvtt.wiki/en/basics/world-scripts">documentation on World scripts</a>
 
 ### Modules
 The next step is to create a module.

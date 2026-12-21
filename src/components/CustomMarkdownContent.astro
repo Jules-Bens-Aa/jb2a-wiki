@@ -1,0 +1,9 @@
+---
+// starlight-image-zoom and starlight-blog both override MarkdownContent, and only one can win.
+// This combines them: image zoom on every page, plus date, tags and previous/next links on patch notes.
+import ImageZoom from 'starlight-image-zoom/components/ImageZoom.astro'
+import BlogMarkdownContent from 'starlight-blog/overrides/MarkdownContent.astro'
+---
+
+<ImageZoom />
+<BlogMarkdownContent><slot /></BlogMarkdownContent>
