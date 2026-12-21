@@ -201,33 +201,35 @@ Click on this button, in the Token Tools on the left-hand side toolbar to open t
 | Icons | Description |
 | :---: | --- |
 | <Image src={seqPlayIcon} alt="play icon" style="display: inline; vertical-align :middle; width: 20px; background-color: white; border-radius: 0.3em; padding: 0.3em;" /> | Preview the animation |
-| <Image src={seqFilepathIcon} alt="filepath icon" style="display: inline; vertical-align :middle; width: 20px; background-color: white; border-radius: 0.3em; padding: 0.3em;" /> | Copy the full Filepath to the animation |
-| <Image src={seqDatapathIcon} alt="datapath icon" style="display: inline; vertical-align :middle; width: 20px; background-color: white; border-radius: 0.3em; padding: 0.3em;" /> | Copy the Datapath to the animation(s) |
+| <Image src={seqFilepathIcon} alt="filepath icon" style="display: inline; vertical-align :middle; width: 20px; background-color: white; border-radius: 0.3em; padding: 0.3em;" /> | Copy the full file path to the animation |
+| <Image src={seqDatapathIcon} alt="database path icon" style="display: inline; vertical-align :middle; width: 20px; background-color: white; border-radius: 0.3em; padding: 0.3em;" /> | Copy the database path to the animation(s) |
 
-You can now browse through all our animations, search for a specific one, preview it and copy the **Filepath** or database path, also called **Datapath** .
+You can now browse through all our animations, search for a specific one, preview it and copy the **file path** or the **database path**.
 
 <Aside>
-We recommend using the **Database Path** for more flexibility, and added intelligent behaviours from the Sequencer module. 
+We recommend using the **database path** for more flexibility, and added intelligent behaviours from the Sequencer module. 
 </Aside>
 
-<LinkCard title="What's a Datapath?" href="/jb2a-wiki/getting-started/glossary#data-path" />
+<LinkCard title="What's a Database Path?" href="/jb2a-wiki/getting-started/glossary#database-path" />
 
 #### Randomisation of animations
 
-Using Sequencer's Datapath allows for some randomisation. 
+Using Sequencer's database path allows for some randomisation. 
 
 For example, ``jb2a.condition.boon.01.001.blue`` refers to one specific animation. 
 
 If you remove the color at the end of it and only have ``jb2a.condition.boon.01.001``, Sequencer will pick one of 4 different animations, corresponding to the blue, green, red and yellow existing animations.
 
-Furthermore, if you remove the 001 part and paste ``jb2a.condition.boon.01`` instead, Sequencer will pick at random in the 68 existing animations under that particular Datapath! To better understand this, untick the "List View" option of the Sequencer Database Viewer. If you press the preview button on a category a few times, you'll see that the animation is picked at random!
+Furthermore, if you remove the 001 part and paste ``jb2a.condition.boon.01`` instead, Sequencer will pick at random in the 68 existing animations under that particular database path! To better understand this, untick the "List View" option of the Sequencer Database Viewer. If you press the preview button on a category a few times, you'll see that the animation is picked at random!
 
 In theory, you could just write ``jb2a`` and it would pick at random from **ALL** our animations but we do not advise you to try as there are too many animations to handle and it could be very costly for your computer!
 
 <p align="center"><Image src={seqDatabaseListView} alt="Sequencer Database Viewer List-View setting unchecked" style="width: 100%;"/></p>
 
-### Sequencer Manager
+<span id="sequencer-manager"></span>
 
-The [Sequencer Effect Manager](https://fantasycomputer.works/FoundryVTT-Sequencer/#/effect-manager?id=show-effect-manager) can be used to stop any persistent animation on the FoundryVTT Canvas. However, in order for the animation to appear in the Sequencer manager, persistent animations must be created using the `.persist()` Sequencer function.
+### Sequencer Effect Manager
+
+The [Sequencer Effect Manager](https://fantasycomputer.works/FoundryVTT-Sequencer/#/effect-manager?id=show-effect-manager) can be used to stop any persistent animation on the FoundryVTT Canvas. However, in order for the animation to appear in the Sequencer Effect Manager, persistent animations must be created using the `.persist()` Sequencer function.
 
 <p align="center"><Image src={seqManager} alt="How to open the Sequencer Effect Manager" style="width: 50%;"/></p>

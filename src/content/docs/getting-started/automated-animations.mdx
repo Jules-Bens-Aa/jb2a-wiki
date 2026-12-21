@@ -43,7 +43,7 @@ Before embarking on this step, read the “Prerequisites” and “Understanding
 
 This step-by-step guide is for the **DnD5e gaming system**. Some things may be different depending on the game system you wish to use. If Automated Animations is compatible with your game system, only the character sheet part will need to be adapted.
 
-<LinkButton href="https://github.com/otigon/automated-jb2a-animations?tab=readme-ov-file#introduction" icon="external" variant="secondary">List of compatible game systems for Automated Animations</LinkButton>
+<LinkButton href="https://github.com/theripper93/autoanimations/tree/HEAD/src/system-support" icon="external" variant="secondary">List of compatible game systems for Automated Animations</LinkButton>
 
 ### Requirements
 
@@ -52,7 +52,7 @@ To follow this guide, here's what you need:
     - A world for the DnD5e game system.
 - Modules
     - Sequencer from Fantasy Computerworks.
-    - Automated Animations from Otigon.
+    - Automated Animations from theripper93. The latest version requires Foundry VTT V14.
     - Our Free or Patreon module.
 
 These modules must be installed with their dependencies. FoundryVTT will alert you when this is the case. Make sure they are all updated. Then all these modules must be activated in your world.
@@ -141,7 +141,7 @@ The version of our Free or Patreon module is not important for this guide.
 
         <p align="center"><video  controls muted="true" ><source src={ guideAaFogDelete01 } type="video/webm"></source></video></p>
 
-        Alternatively, go to the Sequencer Manager, the button on the left-hand bar of FoundryVTT. This is where you'll find all the persistent animations on the Canvas. Then go to the template tool to remove the template from the canvas.
+        Alternatively, go to the Sequencer Effect Manager, the button on the left-hand bar of FoundryVTT. This is where you'll find all the persistent animations on the Canvas. Then go to the template tool to remove the template from the canvas.
 
         <p align="center"><video  controls muted="true" ><source src={ guideAaFogDelete02 } type="video/webm"></source></video></p>
 
@@ -161,33 +161,32 @@ The version of our Free or Patreon module is not important for this guide.
 
     12. Inflict Wounds is a bit special. It could be possible to configure it in the melee tab but also in the On Token tab, depending on the animations you want to use. This was simply to illustrate what follows.
 
-    13. Automated Animations has very few pre-configured animated effects. These are generally called Effects. Depending on the game system you are using, there are several options available to you:
+    13. Automated Animations has very few pre-configured animated effects. These are generally called Presets. Depending on the game system you are using, there are several options available to you:
 
         - If you are using D&D5e, you can install the D&D5e animations module made by Vauxs among others. It can be downloaded and installed via FoundryVTT directly.
 
             <LinkCard title="D&D5e Animations" href="/jb2a-wiki/external-resources/community-links#dd5e-animations" />
 
-        - If you are using PF2e, you can install the PF2e Animations module or the PF2e Graphics module, which is currently under development. They can be downloaded and installed via FoundryVTT directly.
+        - If you are using PF2e, you can install the PF2e Animations module. It can be downloaded and installed via FoundryVTT directly. Trigger Animations is another option: it works without Automated Animations, and its presets are in Trigger Animations Trove.
 
             <CardGrid>
                 <LinkCard title="PF2e Animations" href="/jb2a-wiki/external-resources/community-links#pf2e-animations" />
-                <LinkCard title="PF2e Graphics" href="/jb2a-wiki/external-resources/community-links#pf2e-graphics" />
+                <LinkCard title="Trigger Animations" href="/jb2a-wiki/external-resources/community-links#trigger-animations" />
             </CardGrid>
 
         - For other game systems, you can join our Discord server, in the channel #aa-autorec-sharing,  where people may have shared their presets. For example Cyberpunk and Warhammer.
 
             <LinkButton href="https://discord.gg/gmd8MAPX4m" icon="discord" variant="secondary">Join our Discord</LinkButton>
     
-    14. This is where the guide ends. To go further with Automated Animations, we recommend that you read its documentation. Otigon has explained everything in more detail. For example :
+    14. This is where the guide ends. To go further with Automated Animations, we recommend that you read its documentation, where everything is explained in more detail.
 
-        <LinkButton href="https://github.com/otigon/automated-jb2a-animations/wiki/Configure-Effects" icon="external" variant="secondary">How to configure an Effect</LinkButton>
-        <LinkButton href="https://github.com/otigon/automated-jb2a-animations/wiki/PERSISTENT-EFFECTS" icon="external" variant="secondary">About persistent Effects</LinkButton>
+        <LinkButton href="https://wiki.theripper93.com/free/autoanimations" icon="external" variant="secondary">Automated Animations documentation</LinkButton>
  
 </Steps>
 
 ## Customize your effect
 
-Since the dropdown menus don't include all of our assets, there's a handy Custom Field in each Autorec menu effect so you can copy and paste any Datapath.
+Since the dropdown menus don't include all of our assets, there's a handy Custom Field in each Autorec menu effect so you can copy and paste any database path.
 
 In the next example, we will reuse concepts explained in the previous section and setup the Sanctuary spell as an On-Token effect. 
 
@@ -220,7 +219,7 @@ Let's create the Source Animation checkbox so we can add an animation on `Akra`,
         ```
         cast shape circle single
         ```
-        Click on the little Datapath icon to copy it in your clipboard.
+        Click on the little database path icon to copy it in your clipboard.
 
         ```
         jb2a.cast_shape.circle.single01.yellow
@@ -234,7 +233,7 @@ Let's create the Source Animation checkbox so we can add an animation on `Akra`,
 
         <p align="center"><Image src={guideAaAssetLibrary} alt="Asset Library Website" style="width: 50%;"/></p>
 
-    3. Enable the custom field and paste the Datapath for the source animation.      
+    3. Enable the custom field and paste the database path for the source animation.      
 
         By default, all the subsequent effect sections will wait for the end of this source animation section in order to start. For this example, let's set the ``Wait`` section at the bottom to be ``-2000``, which means the next section will start 2000 milliseconds before the end of this current effect section, so almost at the same time.
 
@@ -259,12 +258,12 @@ Now the Primary Animation. We'll use a boon condition for this one.
         condition boon yellow 003
         ```
 
-        Click on the little Datapath icon to copy it in your clipboard.
+        Click on the little database path icon to copy it in your clipboard.
 
         ```
         jb2a.condition.boon.01.003.yellow
         ```
-    2. Enable the custom field and paste the Datapath for the primary animation.
+    2. Enable the custom field and paste the database path for the primary animation.
 
         <p align="center"><Image src={guideAaSanctuaryPrimary} alt="Custom Field in Autorecognition Menu" style="width: 50%;"/></p>
 
@@ -282,13 +281,13 @@ You can add a Secondary Animation, like a particle animation, perfect for adding
         particles inward greenyellow
         ```
 
-        Click on the little Datapath icon to copy it in your clipboard.
+        Click on the little database path icon to copy it in your clipboard.
 
         ```
         jb2a.particles.inward.greenyellow.01.02
         ```
 
-    2. Enable the custom field and paste the Datapath for the secondary animation. Changing the playback rate to 2 in this case adds a little bit more dynamism to the overall feel.
+    2. Enable the custom field and paste the database path for the secondary animation. Changing the playback rate to 2 in this case adds a little bit more dynamism to the overall feel.
 
         <p align="center"><Image src={guideAaSanctuarySecondary} alt="Secondary Animation in Autorecognition Menu for Sanctuary" style="width: 50%;"/></p>
 
@@ -298,7 +297,7 @@ You can add a Secondary Animation, like a particle animation, perfect for adding
 
 Now, finally, the Target Animation. The animation from this section needs to stay on the target, looping, until we dismiss it. For this, we'll use one of the "complete" animations. 
 
-These complete animations have extra timing information saved in the Sequencer Database, so using the Datapath will let Sequencer know how to handle the intro, loop and outro sections.
+These complete animations have extra timing information saved in the Sequencer Database, so using the database path will let Sequencer know how to handle the intro, loop and outro sections.
 
 <Steps>
 
@@ -308,13 +307,13 @@ These complete animations have extra timing information saved in the Sequencer D
         markers shield rampart complete yellow
         ```
 
-        Click on the little Datapath icon to copy it in your clipboard.
+        Click on the little database path icon to copy it in your clipboard.
 
         ```
         jb2a.markers.shield_rampart.complete.03.yellow
         ```
 
-    2. Enable the custom field and paste the Datapath for the target animation. 
+    2. Enable the custom field and paste the database path for the target animation. 
     
         In the options, make sure you tick the `Persistent` setting, and we can tick the `Bind Visibility` and `Bind Alpha` settings too, so that the animation turns invisible in case the token becomes invisible.
 
@@ -334,4 +333,4 @@ This was only one way to setup and customize a spell. There are plenty of differ
     
 Some prefer to use the Active Effects tab to setup persistent animations, so that the animation is dismissed automatically when the active effect is turned off. It can be beneficial if you decided to go with a fully automated game using MIDI and the like. 
         
-You can also use macros and plug them into an Autorec effect in order to go beyond what A-A's user interface has to offer. It really comes down to preference and how far you want to take things, and how much time you want to invest!
+You can also use macros and plug them into an Autorec effect in order to go beyond what Automated Animations' user interface has to offer. It really comes down to preference and how far you want to take things, and how much time you want to invest!

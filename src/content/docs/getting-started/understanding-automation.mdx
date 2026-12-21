@@ -55,9 +55,9 @@ Let's have a look at the existing user interfaces:
 
 <Tabs>
   <TabItem label="Automated Animations">
-  **Made by Otigon, theripper93 has taken over the module**
+  **Made by Otigon, now maintained by theripper93**
 
-    This module is the first user interface made for Sequencer on FoundryVTT. And it was created by one of our very first patrons! Automated Animation (or A-A) allows you to create your own effects using any animated asset, not just ours. You can set up and play effects for melee or ranged attacks, effects on tokens and templates, as well as auras and active effects.
+    This module is the first user interface made for Sequencer on FoundryVTT. And it was created by one of our very first patrons! Automated Animations (or A-A) allows you to create your own effects using any animated asset, not just ours. You can set up and play effects for melee or ranged attacks, effects on tokens and templates, as well as auras and active effects.
 
     You can also add sound effects to your effects and use custom macros if you want to go beyond the possibilities provided by the module.
 
@@ -73,18 +73,18 @@ Let's have a look at the existing user interfaces:
     />
 
   </TabItem>
-  <TabItem label="PF2e Graphics">
+  <TabItem label="Trigger Animations">
   **Made by Vauxs**
 
-  This module is still in alpha as of the time writing this (November 2024) and will replace both Automated-Animations and PF2e-Animations, being both a user-interface and a library of effect presets. 
-  
+  This module lets you create your own animations with nodes. It works without Automated Animations and replaces PF2e Graphics, which is no longer maintained. It requires Foundry VTT V14.
+
   <Aside>
-  You can contribute to these presets on the <LinkButton href="https://github.com/MrVauxs/pf2e-graphics" icon="github">project’s Github</LinkButton>
+  For PF2e and SF2e, there is a library of effect presets made by ChasarooniZ: [Trigger Animations Trove](/jb2a-wiki/external-resources/community-links#trigger-animations-trove).
   </Aside>
 
   <LinkCard
-    title="Learn more about Pf2e Graphics"
-    href="/jb2a-wiki/external-resources/community-links#pf2e-graphics"
+    title="Learn more about Trigger Animations"
+    href="/jb2a-wiki/external-resources/community-links#trigger-animations"
   />
 
   </TabItem>
@@ -104,9 +104,9 @@ Using a feature from the Sequencer module, we can register our assets in a datab
     <TabItem label="JB2A modules">
         **Made by us !**
 
-        That's where our modules are in this environment. In addition to our assets, we provide a simple database to store them on Sequencer. This will allow you to browse them in the Sequencer Database Viewer, and to copy the data path or file path of an asset with a single click when you need it.
+        That's where our modules are in this environment. In addition to our assets, we provide a simple database to store them on Sequencer. This will allow you to browse them in the Sequencer Database Viewer, and to copy the database path or file path of an asset with a single click when you need it.
 
-        It also enables user interface modules and preset modules to use data paths in their workflow.
+        It also enables user interface modules and preset modules to use database paths in their workflow.
     </TabItem>
     <TabItem label="SoundFX Library">
         **Made by Material Foundry**
@@ -135,32 +135,32 @@ Using a feature from the Sequencer module, we can register our assets in a datab
 #### Effect Presets
 A library of effect presets goes a step further. It can be a combination of video, sound and images to represent an attack, spell, feature…etc
 
-The community has worked to create these presets and MrVauxs has created modules to import these into Automated-Animations automatically for D&D5e and PF2e.
+The community has worked to create these presets and MrVauxs has created modules to import these into Automated Animations automatically for D&D5e and PF2e.
 <Tabs>
-    <TabItem label="D&D5e-Animations">
+    <TabItem label="D&D5e Animations">
         **Made by Vauxs, helped by Sisimshow, Joost and more…**
 
-        This module automatically populates the global recognition menu from Automated Animations with a lot of pre-configured effect presets for Dungeons and Dragons 5th Edition system. It used to include sounds from the SoundFX Library module but Sisimshow has recently re-worked the presets for 5e-Animations in order to implement the 2024 rules of D&D, and also now includes sounds from the PSFX module instead.
+        This module automatically populates the global recognition menu from Automated Animations with a lot of pre-configured effect presets for Dungeons and Dragons 5th Edition system. Sisimshow has re-worked the presets in order to implement the 2024 rules of D&D, and all the sounds now come from the PSFX module.
 
         <LinkCard
-          title="Learn more about D&D5e-Animations"
+          title="Learn more about D&D5e Animations"
           href="/jb2a-wiki/external-resources/community-links/#dd5e-animations"
         />
 
     </TabItem>
-    <TabItem label="PF2e-Animations">
+    <TabItem label="PF2e Animations">
         **Made by Vauxs**
 
         This module also populates the global recognition menu from Automated Animations with a lot of pre-configured effect presets, specifically for the Pathfinder 2nd Edition system. Very few sounds are configured for this module.
 
         <LinkCard
-          title="Learn more about PF2e-Animations"
+          title="Learn more about PF2e Animations"
           href="/jb2a-wiki/external-resources/community-links#pf2e-animations"
         />
 
     </TabItem>
     <TabItem label="Auto-Rec Sharing">
-        Other preset libraries you can import manually within Automated-Animations as a file in the JSON format. 
+        Other preset libraries you can import manually within Automated Animations as a file in the JSON format. 
         
         You can find a couple of these shared on the <a href="https://discord.com/channels/772596237605011466/1054068459710988438" icon="discord">#aa-autorec-sharing</a> channel on our Discord, for the Cyber Punk Red and Warhammer game systems.
 
