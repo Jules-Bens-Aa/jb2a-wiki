@@ -96,28 +96,23 @@ export default defineConfig({
                 link: '/',
             },
             {
-                label: '',
-                link: '',
-                attrs: {style: '  border-top: 1px solid var(--sl-color-hairline); border-radius: 0px; opacity: 1'}
-            },
-            {
-                label: 'Getting-Started',
-                // badge: 'Important',
+                label: 'Getting Started',
                 collapsed: true,
                 items: [
                     'getting-started/prerequisites',
                     'getting-started/understanding-automation',
                     'getting-started/our-patreon',
-                    'getting-started/guides',
-                    'getting-started/jb2a-fvtt',
-                    'getting-started/jb2a-other-vtts',
                     'getting-started/discord',
                 ]
             },
             {
-                label: '',
-                link: '',
-                attrs: {style: '  border-bottom: 1px solid var(--sl-color-hairline); border-radius: 0px; opacity: 1'}
+                label: 'Install & Use',
+                collapsed: true,
+                items: [
+                    'getting-started/guides',
+                    'getting-started/jb2a-fvtt',
+                    'getting-started/jb2a-other-vtts',
+                ]
             },
             // {
             //     label: 'Frequently Asked Questions',
@@ -139,6 +134,15 @@ export default defineConfig({
                     'troubleshooting/online-hosting',           
                 ]
             },
+            {
+                label: 'External Resources',
+                collapsed: true,
+                items: [
+                    'external-resources/community-links',
+                    'external-resources/sfx',
+                    'external-resources/useful-tools',
+                ]
+            },
             { 
                 label: 'Other Projects',
                 collapsed: true,
@@ -147,15 +151,6 @@ export default defineConfig({
                     'other-projects/token-animator-guide',
                     'other-projects/extras-free-module',
                     'other-projects/music-puzzle'
-                ]
-            },
-            {
-                label: 'External Resources',
-                collapsed: true,
-                items: [
-                    'external-resources/community-links',
-                    'external-resources/sfx',
-                    'external-resources/useful-tools',
                 ]
             },
             {
