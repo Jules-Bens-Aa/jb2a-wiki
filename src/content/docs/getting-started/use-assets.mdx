@@ -1,0 +1,233 @@
+---
+title: Use the assets
+---
+import { Aside, FileTree, LinkCard, Steps, Tabs, TabItem } from '@astrojs/starlight/components';
+
+import { Image } from 'astro:assets'
+
+import fvttToolFilePicker from '/src/assets/img/fvtt-toolbar-filepicker.png'
+import forgeAssetLocationFree from '/src/assets/img/theforge-assetlocation-free.png'
+import forgeAssetLocationPatreon from '/src/assets/img/theforge-assetlocation-patreon.png'
+import seqDatabaseViewer from '/src/assets/img/seq-database-viewer.png'
+import seqDatabaseListView from '/src/assets/img/seq-database-viewer-list-view.png'
+import seqManager from '/src/assets/img/seq-manager.png'
+import seqDatapathIcon from '/src/assets/vect/database-solid.svg'
+import seqFilepathIcon from '/src/assets/vect/file-solid.svg'
+import seqPlayIcon from '/src/assets/vect/play-solid.svg'
+
+## JB2A + FoundryVTT core
+
+What is described in this subsection applies to any game system and without additional modules. In other words, with the FoundryVTT core.
+
+### Assets Location
+
+#### Free Module
+
+Select the corresponding tab.
+
+<Tabs syncKey="modulelocation">
+
+    <TabItem label="Default Location">
+
+        Our assets are in the `Library` folder in our modules. Once in the FoundryVTT `data` folder, you'll find them in this location: 
+    
+        <FileTree>
+
+            - data
+              - modules
+                - JB2A_DnD5e
+                  - artwork/
+                  - **Library/**
+                  - packs/
+                  - scripts/
+                  - module.json
+              - systems/
+              - worlds/
+
+        </FileTree>
+
+        <LinkCard title="How to find Foundry Data Folder" href="/jb2a-wiki/getting-started/install#foundryvtt-data-folder" />
+
+        You can also browse our assets once your world is loaded. In the toolbar on the left of your screen, click on the `Tile Control` button, then on `Tile Browser` to open the file picker window.
+
+        <p align="center"><Image src={fvttToolFilePicker} alt="Accessing Tile FilePicker on FoundryVTT" style="width: 10%;"/></p>
+
+        By default, you can find all our assets using this path:
+
+        ```
+        data/modules/JB2A_DnD5e/Library/
+        ```
+        
+    </TabItem>
+
+    <TabItem label="The Forge Location">
+
+        You cannot access our assets via The Forge interface but you can browse our assets once in your world, on FoundryVTT.
+
+        <Steps>
+
+            1. In the toolbar on the left of your screen, click on the `Tile Control` button and then `Tile Browser` to open the file picker window.
+
+                <p align="center"><Image src={fvttToolFilePicker} alt="Accessing Tile FilePicker on FoundryVTT" style="width: 10%;"/></p>
+
+            2. Once the file picker is open, go to `The Bazaar` tab and all our assets are listed in the `modules/JB2A_DnD5e/Library` folder.
+
+                <p align="center"><Image src={forgeAssetLocationFree} alt="The Forge and our Free Module - Asset Location in FoundryVTT" style="width: 50%;"/></p>
+
+        </Steps>
+
+    </TabItem>
+
+</Tabs>
+
+#### Patreon Module
+
+Select the corresponding tab.
+
+<Tabs syncKey="modulelocation">
+
+    <TabItem label="Default Location">
+    
+        Our assets are in the `Library` folder in our modules. Once in the FoundryVTT `data` folder, you'll find them in this location: 
+    
+        <FileTree>
+
+            - data
+              - modules
+                - jb2a_patreon
+                  - artwork/
+                  - **Library/**
+                  - packs/
+                  - scripts/
+                  - module.json
+              - systems/
+              - worlds/
+
+        </FileTree>
+
+        <LinkCard title="How to find Foundry Data Folder" href="/jb2a-wiki/getting-started/install#foundryvtt-data-folder" />
+
+        You can also browse our assets once your world is loaded. In the toolbar on the left of your screen, click on the `Tile Control` button, then on `Tile Browser` to open the file picker window.
+
+        <p align="center"><Image src={fvttToolFilePicker} alt="Accessing Tile FilePicker on FoundryVTT" style="width: 10%;"/></p>
+
+        By default, you can find all our assets using this path:
+
+        ```
+        data/modules/jb2a_patreon/Library/
+        ```
+
+    </TabItem>
+
+    <TabItem label="The Forge Location">
+
+        You cannot access our assets via The Forge interface, nor download them directly from The Forge.
+
+        <Aside>
+            Once you have subscribed to one of our tiers on Patreon, we recommend that you download the `.zip` file of our module directly from the <a href="https://www.patreon.com/posts/56246490/" >Master Post</a>. Simply so that you have a backup of our module when needed.
+        </Aside>
+
+        You can browse our assets once in your world, on FoundryVTT.
+
+        <Steps>
+
+            1. In the toolbar on the left of your screen, click on the `Tile Control` button and then `Tile Browser` to open the file picker window.
+
+                <p align="center"><Image src={fvttToolFilePicker} alt="Accessing Tile FilePicker on FoundryVTT" style="width: 10%;"/></p>
+
+            2. Once the file picker is open, go to `The Bazaar` tab and all our assets are listed in the `modules/jb2a_patreon/Library` folder.
+
+                <p align="center"><Image src={forgeAssetLocationPatreon} alt="The Forge and our Patreon Module - Asset Location in FoundryVTT" style="width: 50%;"/></p>
+
+        </Steps>  
+        
+    </TabItem>
+    
+</Tabs>
+
+### FoundryVTT Tools
+
+Select the corresponding tab.
+
+<Tabs>
+
+    <TabItem label="Tiles">
+
+        To use an animated asset as a tile to a FoundryVTT canvas, follow the instructions on the official website.
+        [FoundryVTT Tiles Documentation](https://foundryvtt.com/article/tiles/)
+
+        <Aside title= "What is a Tile?">
+        If you don't know what a tile is on FoundryVTT, we encourage you to read the first `Overview` section of their documentation.
+        </Aside>
+
+    </TabItem>
+
+    <TabItem label="Tokens">
+
+        To use an animated asset as a token on FoundryVTT, follow the instructions on the official website. The information you need can be found in the ‘Token Configuration Options -> The Appearance Tab’ section. 
+        [FoundryVTT Token Documentation](https://foundryvtt.com/article/tokens/)
+
+        <Aside title="What is a Token?">
+        If you don't know what a token is on FoundryVTT, we encourage you to read the first `Overview` section of their documentation.
+        </Aside>
+
+    </TabItem>
+  
+    <TabItem label="Macros">
+    
+        This method requires a __good knowledge of javascript__ to be able to do just about anything with our assets. To find out more about what a macro is on FoundryVTT and how to use them, read the documentation provided on their official website.
+        [FoundryVTT Macros Documentation](https://foundryvtt.com/article/macros/)
+
+        Depending on the game system you're using, you won't necessarily have to use macros to do the most basic automation, such as triggering an animated effect when a player takes an action on their character sheet.
+
+        <Aside>
+        The Sequencer module, created by Fantasy Computerworks, makes it much easier to write macros to create effects from our animated assets. We'll talk more about this later.
+        </Aside>
+
+        <LinkCard title="More about Sequencer" href="/jb2a-wiki/external-resources/community-links#sequencer" />
+
+    </TabItem>
+
+</Tabs>
+
+## JB2A + Sequencer
+
+### Database Viewer
+
+Click on this button, in the Token Tools on the left-hand side toolbar to open the Sequencer Database Viewer.
+
+<p align="center"><Image src={seqDatabaseViewer} alt="Sequencer Database Viewer" style="width: 100%;"/></p>
+
+| Icons | Description |
+| :---: | --- |
+| <Image src={seqPlayIcon} alt="play icon" style="display: inline; vertical-align :middle; width: 20px; background-color: white; border-radius: 0.3em; padding: 0.3em;" /> | Preview the animation |
+| <Image src={seqFilepathIcon} alt="filepath icon" style="display: inline; vertical-align :middle; width: 20px; background-color: white; border-radius: 0.3em; padding: 0.3em;" /> | Copy the full Filepath to the animation |
+| <Image src={seqDatapathIcon} alt="datapath icon" style="display: inline; vertical-align :middle; width: 20px; background-color: white; border-radius: 0.3em; padding: 0.3em;" /> | Copy the Datapath to the animation(s) |
+
+You can now browse through all our animations, search for a specific one, preview it and copy the **Filepath** or database path, also called **Datapath** .
+
+<Aside>
+We recommend using the **Database Path** for more flexibility, and added intelligent behaviours from the Sequencer module. 
+</Aside>
+
+<LinkCard title="What's a Datapath?" href="/jb2a-wiki/getting-started/glossary#data-path" />
+
+#### Randomisation of animations
+
+Using Sequencer's Datapath allows for some randomisation. 
+
+For example, ``jb2a.condition.boon.01.001.blue`` refers to one specific animation. 
+
+If you remove the color at the end of it and only have ``jb2a.condition.boon.01.001``, Sequencer will pick one of 4 different animations, corresponding to the blue, green, red and yellow existing animations.
+
+Furthermore, if you remove the 001 part and paste ``jb2a.condition.boon.01`` instead, Sequencer will pick at random in the 68 existing animations under that particular Datapath! To better understand this, untick the "List View" option of the Sequencer Database Viewer. If you press the preview button on a category a few times, you'll see that the animation is picked at random!
+
+In theory, you could just write ``jb2a`` and it would pick at random from **ALL** our animations but we do not advise you to try as there are too many animations to handle and it could be very costly for your computer!
+
+<p align="center"><Image src={seqDatabaseListView} alt="Sequencer Database Viewer List-View setting unchecked" style="width: 100%;"/></p>
+
+### Sequencer Manager
+
+The [Sequencer Effect Manager](https://fantasycomputer.works/FoundryVTT-Sequencer/#/effect-manager?id=show-effect-manager) can be used to stop any persistent animation on the FoundryVTT Canvas. However, in order for the animation to appear in the Sequencer manager, persistent animations must be created using the `.persist()` Sequencer function.
+
+<p align="center"><Image src={seqManager} alt="How to open the Sequencer Effect Manager" style="width: 50%;"/></p>
