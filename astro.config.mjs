@@ -81,6 +81,7 @@ export default defineConfig({
             //Override *.astro
             SocialIcons: './src/components/CustomSocialIcons.astro',
             Hero: './src/components/CustomHero.astro',
+            MarkdownContent: './src/components/CustomMarkdownContent.astro',
              },  
         
 // Custom Css files        
